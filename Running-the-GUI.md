@@ -1,6 +1,6 @@
 The directions here describe how to run the GUI on the g2field-fe2 machine. 
 
-# General Operation 
+## General Operation 
 
 To run the GUI, run `python yoko_gui.py`.  This will start up the GUI.  Before starting a run,
 enter the IP address of the Yokogawa device, and click **Connect**.  If successful,
@@ -8,7 +8,7 @@ a status message will display saying that you are connected.  Otherwise, an erro
 From here, enter a setpoint in the setpoint field, and click **Apply**.  To start a run,
 click **Start Run**.  To stop a run, click **Stop Run**.  
 
-## Features 
+### Features 
 
 - **PID Parameters**: The PID parameters may be adjusted by clicking **Set Parameters...**.  Once set, click **OK**.  
 
