@@ -1,4 +1,4 @@
-# Prerequisites 
+## Prerequisites 
 
 Some libraries are needed to run the GUI:
 1. python-vxi11 (https://github.com/python-ivi/python-vxi11)
