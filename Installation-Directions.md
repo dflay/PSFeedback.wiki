@@ -1,6 +1,4 @@
-# Installation Directions
-
-## Prerequisites 
+# Prerequisites 
 
 Some libraries are needed to run the GUI:
 1. python-vxi11 (https://github.com/python-ivi/python-vxi11)
@@ -12,16 +10,16 @@ Some libraries are needed to run the GUI:
 
 Note: For the directions below, we may need to enter into the python environment.  Do this by running `pyenv27`.
 
-### VXI-11
+## VXI-11
 
 1. Run `python setup.py install` from the python-vxi11 directory
 
-### numpy
+## numpy
 
 1. Enter into the python environment
 2. Run `sudo yum install numpy.x86_64`
 
-### SIP 
+## SIP 
 
 1. Go to /lib/ directory and unpack the SIP library
 2. Deactivate the UPS environment (comment out .upsrc in the .bashrc file)
@@ -31,14 +29,14 @@ Note: For the directions below, we may need to enter into the python environment
 3. Run the configure script `python configure.py`; this will create the Makefile and associated tools
 4. Run `make`, then `sudo make install`.
 
-### qmake 
+## qmake 
 
 Tool for generating configure script for qmake-based projects (needed for PyQt)
 
 1. Activate the python environment
 2. Run `sudo yum install qconf.x86_64`
 
-### PyQt4 or PyQt5  
+## PyQt4 or PyQt5  
 
 1. Should grab PySide: `sudo yum install python-pyside.x86_64`
 2. Deactivate the UPS environment (comment out .upsrc in the .bashrc file)
@@ -54,7 +52,7 @@ Tool for generating configure script for qmake-based projects (needed for PyQt)
      Try make again.
 8. `sudo make install`
 
-### pyqtgraph
+## pyqtgraph
 
 1. Run `scl enable python27 /bin/bash`
 2. Activate the python environment
