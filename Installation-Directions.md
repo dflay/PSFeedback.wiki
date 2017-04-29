@@ -57,4 +57,4 @@ Tool for generating configure script for qmake-based projects (needed for PyQt)
 1. Run `scl enable python27 /bin/bash`
 2. Activate the python environment
 3. Go to /lib/pyqtgraph-0.10.0
-4. Run the installation script `sudo python setup.py install`
+4. Run the installation script `python setup.py install`
