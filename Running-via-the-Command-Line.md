@@ -26,5 +26,5 @@ After the initialization procedure has been completed, run the main program (pre
 
 ## Output
 
-Every 200 ms, an event is read out from the Yokogawa; this consists of the current in mA, the desired set point, the P, I, and D values, and the status of the system (flags for manual or auto mode, output state of the Yokogawa, simulation/operational mode).  With each event comes a UTC timestamp in the form of an integer.  These data are printed to a *.csv and a ROOT file, in ./data/csv and ./data/ROOTfiles.  
+Every 200 ms, an event is read out from the Yokogawa; this consists of the current in mA, the desired set point in mA, the P, I, and D values, and the status of the system (flags for manual or auto mode, output state of the Yokogawa, simulation/operational mode).  With each event comes a UTC timestamp in the form of an integer.  These data are printed to a *.csv and a ROOT file, in ./data/csv and ./data/ROOTfiles.  
 
