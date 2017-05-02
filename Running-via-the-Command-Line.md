@@ -22,9 +22,8 @@ To update the fixed probe data (field average in Hz), run `python psfb_set_par.p
 
 ## Running the Main Program
 
-After the initialization procedure has been completed, run the main program (preferably in a screen): `python psfb.py`.  To control this program, use the helper program `psfb_set_par.py`, discussed above.
+After the initialization procedure has been completed, run the main program (preferably in a screen): `python psfb.py`.  To control this program, use the helper program `psfb_set_par.py`, discussed above.  Data sets are segmented into runs at a time interval of 2 hours (unless interrupted by the user using the `kill` flag).  This time interval may change.  
 
 ## Output
 
 Every 200 ms, an event is read out from the Yokogawa; this consists of the current in mA, the desired set point in mA, the P, I, and D values, and the status of the system (flags for manual or auto mode, output state of the Yokogawa, simulation/operational mode).  With each event comes a UTC timestamp in the form of an integer.  These data are printed to a *.csv and a ROOT file, in ./data/csv and ./data/ROOTfiles.  
-
