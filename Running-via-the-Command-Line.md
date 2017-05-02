@@ -1,4 +1,4 @@
-## Initialization
+## Initialization and Controlling the Main Program
 
 To get started, we first have to configure the parameter file that the main program will utilize to set the Yokogawa current output.  Run the program `psfb_set_par.py` with the desired commands.  The options are:
 
