@@ -11,3 +11,18 @@ To get started, we first have to configure the parameter file that the main prog
 - **status:** Idle (0) or operational (1).  Useful for stopping the output of the Yokogawa, but not disconnecting from the device
 - **kill:** Passing the value 1 with this flag will disable output on the Yokogawa, set the current to zero, and quit the main program.  When re-starting the main program, use the flag `--kill 0` to allow operation of the Yokogawa. 
 
+### Example Usage
+`python psfb_set_par.py --setpoint 57.4 --p 1.3 --i 0 --d 0` 
+
+The above command applies a set point of 57.4 mA, with P = 1.3, I = 0, and D = 0.  
+
+## Updating the Fixed Probe Data
+
+To update the fixed probe data (field average in Hz), run `python psfb_set_par.py --fp_avg 50145.6` for a field average of 50145.6 Hz.  To set the field average of 20.7 ppm, run `python psfb_set_par.py --fp_avg_ppm 20.7`.  More functionality will be added as the integration with the fixed probe system matures. 
+
+## Running the Main Program
+
+After the initialization procedure has been completed, run the main program (preferably in a screen): `python psfb.py`.  To control this program, use the helper program `psfb_set_par.py`, discussed above.
+
+ 
+
