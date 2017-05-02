@@ -18,7 +18,7 @@ The above command applies a set point of 57.4 mA, with P = 1.3, I = 0, and D = 0
 
 ## Updating the Fixed Probe Data
 
-To update the fixed probe data (field average in Hz), run `python psfb_set_par.py --fp_avg 50145.6` for a field average of 50145.6 Hz.  To set the field average of 20.7 ppm, run `python psfb_set_par.py --fp_avg_ppm 20.7`.  More functionality will be added as the integration with the fixed probe system matures. 
+To update the fixed probe data (field average in Hz), run `python psfb_set_par.py --fp_avg 50145.6` for a field average of 50145.6 Hz.  To set the field average of 20.7 ppm, run `python psfb_set_par.py --fp_avg_ppm 20.7`. Do not use both of these commands; use one or the other.  More functionality will be added as the integration with the fixed probe system matures. 
 
 ## Running the Main Program
 
