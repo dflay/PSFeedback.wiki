@@ -11,7 +11,7 @@ To get started, we first have to configure the parameter file that the main prog
 - **i:** The integral term in the PID loop
 - **d:** The derivative term in the PID loop
 - **status:** Idle (0) or operational (1).  Useful for stopping the output of the Yokogawa, but not disconnecting from the device
-- **kill:** Passing the value 1 with this flag will disable output on the Yokogawa, set the current to zero, and quit the main program.  When re-starting the main program, use the flag `--kill 0` to allow operation of the Yokogawa. 
+- **kill:** Passing the value 1 with this flag will disable output on the Yokogawa, set the current to zero, and quit the main program.  Apply the kill flag with a value of 0 `python psfb_set_par.py --kill 0` before restarting the main program. 
 
 ### Example Usage
 `python psfb_set_par.py --setpoint 57.4 --p 1.3 --i 0 --d 0` 
@@ -24,7 +24,7 @@ To update the fixed probe data (field average in Hz), run `python psfb_set_par.p
 
 ## Running the Main Program
 
-After the initialization procedure has been completed, run the main program (preferably in a screen): `python psfb.py`.  To control this program, use the helper program `psfb_set_par.py`, discussed above.  Data sets are segmented into runs at a time interval of 2 hours (unless interrupted by the user using the `kill` flag).  This time interval may change.  
+After the initialization procedure has been completed, run the main program (preferably in a screen): `python psfb.py`.  To control this program, use the helper program `psfb_set_par.py`, discussed above.  Data sets are segmented into runs at a time interval of 2 hours (unless interrupted by the user using the `kill` flag).  This time interval may change in the future.  
 
 ## Output
 
