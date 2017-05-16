@@ -11,9 +11,10 @@ To get started, we first have to configure the parameter file that the main prog
 - **i:** The integral term in the PID loop
 - **d:** The derivative term in the PID loop
 - **status:** Idle (0) or operational (1).  Useful for stopping the output of the Yokogawa, but not disconnecting from the device
-- **kill:** Passing the value 1 with this flag will disable output on the Yokogawa, set the current to zero, and quit the main program.  Apply the start flag `python psfb_helper.py --start` before restarting the main program. **This will be updated so that the main program can be started directly using this command**.  
+- **kill:** Using this flag will disable output on the Yokogawa, set the current to zero, and quit the main program. Usage: `python psfb_helper.py --kill`.  
+- **start:** Apply the start flag `python psfb_helper.py --start` before restarting the main program. **This will be updated so that the main program can be started directly using this command**.  
 
-### Example Usage
+### Example Usage of the Helper Script
 `python psfb_helper.py --setpoint 57.4E+3 --p 1.3 --i 0 --d 0` 
 
 The above command applies a set point of 57,400 Hz, with P = 1.3, I = 0, and D = 0.  
