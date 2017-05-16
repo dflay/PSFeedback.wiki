@@ -1,4 +1,4 @@
-Here we describe how to run the power supply feedback system using the command line interface.  To use this software, enter into the python environment by running `pyenv`.  
+Here we describe how to run the power supply feedback system using the command line interface.  
 
 ## Initialization and Controlling the Main Program
 
