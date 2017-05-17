@@ -5,6 +5,7 @@ Here we describe how to run the power supply feedback system using the command l
 To get started, we first have to configure the parameter file that the main program will utilize to set the Yokogawa current output.  Run the program `psfb_helper.py` with the desired commands.  The options are:
 
 - **setpoint:** The set point in Hz 
+- **setpoint_mA:** The set point in mA.
 - **manual_mode:** Manual mode will use the set point only, and no PID loop calculations will be conducted;
 - **auto_mode:** Automatic mode will use the fixed probe input with PID loop calculations to keep the value close to the set point.  
 - **sim:** Operational mode (0) or simulation mode (1).  Operational mode will talk to the Yokogawa, and possibly utilize input from the fixed probes (see **mode** above).  Simulation mode will use a random number generator and bypass communication with the Yokogawa.  
