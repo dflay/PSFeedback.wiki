@@ -13,8 +13,8 @@ To get started, we first have to configure the parameter file that the main prog
 - **i:** The integral term in the PID loop
 - **d:** The derivative term in the PID loop
 - **status:** Idle (0) or operational (1).  Useful for stopping the output of the Yokogawa, but not disconnecting from the device
-- **kill:** Using this flag will disable output on the Yokogawa, set the current to zero, and quit the main program. Usage: `python psfb_helper.py --kill`.  
-- **start:** Apply the start flag `python psfb_helper.py --start` to start the main program. This may be used together with the other flags if desired.  
+- **start:** Apply the start flag `python psfb_helper.py --start` to start the main program. This may be used together with the other flags if desired. The main program will be started in a separate screen. Use `screen -ls` to show available screens; it will be labeled as `ps-fdbk`. 
+- **kill:** Using this flag will disable output on the Yokogawa, set the current to zero, and quit the main program. Usage: `python psfb_helper.py --kill`.   
 
 ### Example Usage of the Helper Script
 `python psfb_helper.py --setpoint 57.4E+3 --p 1.3 --i 0 --d 0 --start` 
